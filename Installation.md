@@ -1,7 +1,7 @@
 ## BungeeCord
 
 ### Prequisities
-- Proxy implementing BungeeCord API version 1.9 (build 1120 - https://ci.md-5.net/job/BungeeCord/1120 or higher).
+- Proxy implementing BungeeCord API version 1.9 (`build 1120` - https://ci.md-5.net/job/BungeeCord/1120 or higher).
 - Spigot implementing Bukkit API version 1.8 (`git-Spigot-c3c767f-33d5de3` or higher)
 
 ### Before installation
