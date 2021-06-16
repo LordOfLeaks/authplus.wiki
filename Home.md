@@ -11,5 +11,7 @@ Features:
 
 Useful links:
 How to install AuthPlus? [Installation](https://github.com/LordOfLeaks/authplus/wiki/Installation)
+
 How to configure AuthPlus? [Configuration](https://github.com/LordOfLeaks/authplus/wiki/Configuration)
+
 How to use the API? [API](https://github.com/LordOfLeaks/authplus/wiki/API)
