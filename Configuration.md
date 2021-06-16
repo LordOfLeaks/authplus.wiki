@@ -75,7 +75,7 @@ authplus:
 ```
 
 ## Messages configuration
-*Note: you may use '\n' character representing a new line in messages sent as a kick-message.*
+*Note: you may use '\n' character representing new line in messages sent as a kick-message.*
 
 ### Proxy
 ```
