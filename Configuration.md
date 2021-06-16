@@ -75,6 +75,8 @@ authplus:
 ```
 
 ## Messages configuration
+*Note: you may use '\n' character representing a new line in messages sent as a kick-message.*
+
 ### Proxy
 ```
 # Sent as a kick-message when user cannot login due to database connection failure.
